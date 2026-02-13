@@ -1,0 +1,9 @@
+services:
+  sonar:
+    image: ghcr.io/shadowarcanist/sonar:latest
+    environment:
+      - SERVICE_URL_SONAR_8000
+      - REGISTRY_URL=${REGISTRY_URL}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro # Mount Docker socket to scan local images (required for Trivy to work with local images)
+      - sonar-data:/app/data

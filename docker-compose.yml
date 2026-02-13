@@ -1,0 +1,21 @@
+version: "3.8"
+
+services:
+  sonar:
+    image: ghcr.io/shadowarcanist/sonar:latest
+    container_name: sonar
+    ports:
+      - "8000:8000"
+    # environment:
+    #   - REGISTRY_URL=
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      # Persist SQLite database
+      - ./data:/app/data
+    restart: unless-stopped
+    networks:
+      - sonar-network
+
+networks:
+  sonar-network:
+    driver: bridge

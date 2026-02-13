@@ -1,0 +1,44 @@
+# Git
+.git
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Documentation
+README.md
+LICENSE
+
+# Frontend
+frontend/node_modules
+frontend/.next
+frontend/.env.local
+
+# Backend
+backend/go.work
+backend/go.work.sum
+
+# Data
+data
+
+# Docker
+docker-compose.yml
+
+# Tests
+*_test.go
+frontend/**/*.test.*
+frontend/**/*.spec.*
+
+# Misc
+*.log
+*.md
+Taskfile.yaml
+docker-compose.yaml
+coolify-compose.yml
